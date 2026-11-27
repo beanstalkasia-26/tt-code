@@ -1,4 +1,4 @@
-# NAMTECH Web Project
+# Web Project
 
 The NAMTECH public website and CMS: one Laravel application with a React user interface,
 connected by Inertia. Controllers return React page components and their props; there is no
